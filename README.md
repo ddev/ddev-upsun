@@ -82,7 +82,7 @@ Each test configuration includes coverage for **Redis**, **OpenSearch**, and **M
 
 ## Community feedback requested!
 
-**Your experience is important**: Please let us know about how it went for you here in the [issue queue](https://github.com/ddev/ddev-upsun/issues) or in any of the [DDEV support venues](https://ddev.readthedocs.io/en/stable/users/support/), especially [Discord](https://discord.gg/5wjP76mBJD).
+**Your experience is important**: Please let us know about how it went for you here in the [issue queue](https://github.com/ddev/ddev-upsun/issues) or in any of the [DDEV support venues](https://docs.ddev.com/en/stable/users/support/), especially [Discord](https://discord.gg/5wjP76mBJD).
 
 We're particularly interested in:
 
