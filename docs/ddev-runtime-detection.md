@@ -233,7 +233,7 @@ The proposed solution addresses a fundamental architectural constraint that curr
 ## Implementation Resources
 
 - **DDEV Core Repository**: https://github.com/ddev/ddev
-- **Add-on Development Docs**: https://ddev.readthedocs.io/en/stable/developers/add-ons/
+- **Add-on Development Docs**: https://docs.ddev.com/en/stable/users/extend/creating-add-ons/
 - **Current Implementation**: `pkg/ddevapp/addons.go` in DDEV core
 - **Test Cases**: Examples from ddev-upsun service detection requirements
 
@@ -241,5 +241,5 @@ The proposed solution addresses a fundamental architectural constraint that curr
 
 - [DDEV Dynamic Dependencies PR #7586](https://github.com/ddev/ddev/pull/7586)
 - [Upsun Available Services](https://docs.upsun.com/add-services.html#available-services)
-- [DDEV Add-on Development Guide](https://ddev.readthedocs.io/en/stable/developers/add-ons/)
-- [Platform.sh to Upsun Migration](https://docs.upsun.com/get-started/migrate-from-platformsh.html)
+- [DDEV Add-on Development Guide](https://docs.ddev.com/en/stable/users/extend/creating-add-ons/)
+- [Platform.sh to Upsun Migration](https://developer.upsun.com/tutorials/migration)

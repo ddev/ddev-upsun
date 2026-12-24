@@ -111,7 +111,7 @@ The add-on processes Upsun configuration files:
 
 ### Development Workflow
 - Test with real Upsun projects in `~/tmp/`
-- Use `ddev get .` for local add-on installation during development
+- Use `ddev add-on get .` for local add-on installation during development
 - Validate against DDEV add-on template requirements
 
 ### Code Quality
@@ -142,7 +142,7 @@ The add-on processes Upsun configuration files:
 
 ### Development Workflow
 - Test with real Upsun projects in `~/tmp/`
-- Use `ddev get .` for local add-on installation during development
+- Use `ddev add-on get .` for local add-on installation during development
 - Validate against DDEV add-on template requirements
 
 ### Upsun Integration

@@ -346,6 +346,6 @@ The implementation can be done incrementally, starting with basic service detect
 - [Upsun Available Services](https://docs.upsun.com/add-services.html#available-services)
 - [Platform.sh Application Reference](https://docs.platform.sh/create-apps.html)
 - [Platform.sh Services Configuration](https://docs.platform.sh/add-services.html)
-- [DDEV Add-on Development Guide](https://ddev.readthedocs.io/en/stable/developers/add-ons/)
+- [DDEV Add-on Development Guide](https://docs.ddev.com/en/stable/users/extend/creating-add-ons/)
 - [ddev-platformsh Repository](https://github.com/ddev/ddev-platformsh)
 - [DDEV Dynamic Dependencies PR](https://github.com/ddev/ddev/pull/7586)
