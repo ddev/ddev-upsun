@@ -19,6 +19,7 @@ setup() {
   mkdir -p ~/tmp
   export DDEV_NONINTERACTIVE=true
   export DDEV_NO_INSTRUMENTATION=true
+  export CI=true
 
   # Extract test parameters from BATS test name
   # Expected format: "test-drupal11-mariadb-flex" or "test-drupal11-mariadb-inexact-flex"
