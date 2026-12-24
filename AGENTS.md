@@ -35,7 +35,7 @@ For comprehensive DDEV add-on development documentation, see:
 
 **Test Projects:**
 - Keep sample Upsun test fixtures in `tests/testdata/`
-- Test various PHP versions (8.1-8.4)
+- Test various PHP versions (8.1-8.6)
 - Test database types (MySQL, MariaDB, PostgreSQL)
 - Test variety of services (ApacheSolr and Elasticsearch come next)
 
@@ -119,7 +119,7 @@ The add-on processes Upsun configuration files:
 **Testing Strategy:**
 - Use Bats framework for integration testing
 - Test with multiple database types (MySQL, MariaDB, PostgreSQL)
-- Test with multiple PHP versions (8.1-8.4)
+- Test with multiple PHP versions (8.1-8.6)
 - Validate generated DDEV configurations work correctly
 
 **Security & Configuration:**

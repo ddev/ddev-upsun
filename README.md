@@ -15,7 +15,7 @@ This repository provides a new integration between your Upsun (Flex or Fixed/Pla
 
 ### Dependencies
 
-* Make sure you have DDEV v1.24.8+ installed.
+* Make sure you have DDEV v1.25.5+ installed.
 * Your project should have a valid `.upsun/config.yaml` or `.platform.app.yaml` file.
 
 ### Install
@@ -36,7 +36,7 @@ If you change your `.upsun/config.yaml` (or .platform.app.yaml/.platform), repea
 
 ## What does it do right now?
 
-* Works with Upsun php-based projects, for example `php:8.1`, `php:8.2`, `php:8.3`, or `php:8.4`. It has not been tested with non-PHP projects.
+* Works with Upsun php-based projects, from `php:8.1` to `php:8.6`. It has not been tested with non-PHP projects.
 * Takes your checked-out Upsun project and configures DDEV based on that information:
     * PHP version mapping to DDEV equivalents
     * Database services (MySQL, MariaDB, PostgreSQL)
