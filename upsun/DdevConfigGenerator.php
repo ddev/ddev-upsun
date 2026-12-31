@@ -30,7 +30,8 @@ class DdevConfigGenerator
         '8.2' => '8.2',
         '8.3' => '8.3',
         '8.4' => '8.4',
-        '8.5' => '8.5'
+        '8.5' => '8.5',
+        '8.6' => '8.6'
     ];
 
     // Upsun database service type -> DDEV database service type
