@@ -77,6 +77,8 @@ applications:
         - sodium
         - apcu
         - blackfire
+        - opcache
+        - pdo_mysql
 
 services:
   mariadb:

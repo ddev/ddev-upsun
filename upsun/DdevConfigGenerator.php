@@ -403,6 +403,22 @@ class DdevConfigGenerator
     }
 
     /**
+     * Get the extensions that PHP already has in the web image, where DDEV runs this code
+     */
+    private function getLoadedPhpExtensions(string $phpVersion): array
+    {
+        exec(escapeshellarg("php{$phpVersion}") . ' -m 2>/dev/null', $modules, $exitCode);
+        if ($exitCode !== 0) {
+            // Not every PHP version is in the image. DDEV installs the others later,
+            // with the same extensions as the default PHP.
+            $modules = [];
+            exec('php -m', $modules);
+        }
+
+        return array_map(fn($module) => $module === 'Zend OPcache' ? 'opcache' : strtolower($module), $modules);
+    }
+
+    /**
      * Add PHP runtime extensions as webimage_extra_packages
      */
     private function addPhpExtensions(array &$config): void
@@ -414,14 +430,9 @@ class DdevConfigGenerator
             return;
         }
 
-        // Extensions that don't need separate packages (built-in or special handling)
-        $skipExtensions = [
-            'sodium',    // Built into PHP 8.0+
-            'blackfire', // Provided by DDEV
-            'pdo_pgsql', // provided by DDEV
-            'pgsql'
-
-        ];
+        // Many built-in extensions, such as pdo_mysql, have no package of their own.
+        // DDEV provides blackfire, but doesn't load it by default.
+        $skipExtensions = [...$this->getLoadedPhpExtensions($phpVersion), 'blackfire'];
 
         $packages = [];
         $addedExtensions = [];

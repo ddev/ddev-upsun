@@ -148,6 +148,15 @@ run_unified_test() {
   assert_success
   assert_output --partial "PHP ${EXPECTED_PHP_VERSION}"
 
+  # DDEV already has these, and a package for them may not exist
+  echo "# Testing built-in extensions" >&3
+  run grep -E 'opcache|pdo_mysql' .ddev/config.upsun.yaml
+  assert_failure
+  run ddev exec "php -m"
+  assert_success
+  assert_output --partial "Zend OPcache"
+  assert_output --partial "pdo_mysql"
+
   # Test database configuration
   echo "# Testing database: expected ${EXPECTED_DDEV_DB_CONFIG}" >&3
   run ddev describe -j
